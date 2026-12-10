@@ -1,0 +1,456 @@
+{
+  "config": "{\"version\":\"5.66\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU06\",\"type\":2,\"version\":{\"visual\":\"1.8.79\",\"report\":\"2.0.79\",\"page\":\"1.3.79\"}}},\"activeSectionIndex\":2,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"useStylableVisualContainerHeader\":true,\"useEnhancedTooltips\":true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU06",
+            "path": "BaseThemes/CY24SU06.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection1",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"256c919fce4343a19234\",\"layouts\":[{\"id\":0,\"position\":{\"x\":210,\"y\":42,\"z\":2000,\"width\":190,\"height\":90,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Avg Income\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Income\"},\"Name\":\"marketing_clean.Avg Income\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Average income'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.00,
+          "width": 190.00,
+          "x": 210.00,
+          "y": 42.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"287d4fe6c7f448c49f77\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":200,\"z\":7000,\"width\":250,\"height\":170,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Marital_Status\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Marital_Status\"},\"Name\":\"marketing_clean.Marital_Status\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Marital_Status'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 170.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 200.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"371ec4c055d04ec19fc8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":350,\"y\":420,\"z\":13000,\"width\":330,\"height\":290,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Marital_Status\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Campaign Response Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Marital_Status\"},\"Name\":\"marketing_clean.Marital_Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Campaign Response Rate\"},\"Name\":\"marketing_clean.Campaign Response Rate\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Campaign Response Rate\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Response rate by Marital status'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 290.00,
+          "width": 330.00,
+          "x": 350.00,
+          "y": 420.00,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"565580122cc046d79fc7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":5,\"z\":0,\"width\":900,\"height\":32,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Retailer customers - overview  |  slicers filter every visual and measure on the page\",\"textStyle\":{\"fontSize\":\"13pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 32.00,
+          "width": 900.00,
+          "x": 10.00,
+          "y": 5.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"591a0027582841ff9eee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":690,\"y\":420,\"z\":14000,\"width\":320,\"height\":290,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Total_Children\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Campaign Response Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total_Children\"},\"Name\":\"marketing_clean.Total_Children\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Campaign Response Rate\"},\"Name\":\"marketing_clean.Campaign Response Rate\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total_Children\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Response rate by number of children'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 290.00,
+          "width": 320.00,
+          "x": 690.00,
+          "y": 420.00,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"5bba3b97988b46e29306\",\"layouts\":[{\"id\":0,\"position\":{\"x\":610,\"y\":42,\"z\":4000,\"width\":190,\"height\":90,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Campaign Response Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Campaign Response Rate\"},\"Name\":\"marketing_clean.Campaign Response Rate\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pilot response rate'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.00,
+          "width": 190.00,
+          "x": 610.00,
+          "y": 42.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"6389b22ae45147768531\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":42,\"z\":1000,\"width\":190,\"height\":90,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customers'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.00,
+          "width": 190.00,
+          "x": 10.00,
+          "y": 42.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"65c584e7aaa647ba9996\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":536,\"z\":15000,\"width\":250,\"height\":174,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Living_With\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Avg Spending per Customer\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Living_With\"},\"Name\":\"marketing_clean.Living_With\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Spending per Customer\"},\"Name\":\"marketing_clean.Avg Spending per Customer\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Spending per Customer\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg spending: partner vs alone'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 174.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 536.00,
+          "z": 15000.00
+        },
+        {
+          "config": "{\"name\":\"6e5a437ec0894f748bb5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":410,\"y\":42,\"z\":3000,\"width\":190,\"height\":90,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Avg Spending per Customer\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Spending per Customer\"},\"Name\":\"marketing_clean.Avg Spending per Customer\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg 2-year spending'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.00,
+          "width": 190.00,
+          "x": 410.00,
+          "y": 42.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"76f3a49f6fb14a8e8f20\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":42,\"z\":6000,\"width\":250,\"height\":150,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Education\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"},\"Name\":\"marketing_clean.Education\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Education'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 42.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"7e88e2fbaad440b9aed0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":378,\"z\":8000,\"width\":250,\"height\":150,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Income_Band\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"},\"Name\":\"marketing_clean.Income_Band\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Income_Band'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 378.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"85a4a958b34249ef84c6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":140,\"z\":9000,\"width\":330,\"height\":270,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Education\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"},\"Name\":\"marketing_clean.Education\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customers by Education'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 330.00,
+          "x": 10.00,
+          "y": 140.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"9b3c08af114248adb57f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":420,\"z\":12000,\"width\":330,\"height\":290,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Education\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Campaign Response Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"},\"Name\":\"marketing_clean.Education\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Campaign Response Rate\"},\"Name\":\"marketing_clean.Campaign Response Rate\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Response rate by Education (DAX measure)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 290.00,
+          "width": 330.00,
+          "x": 10.00,
+          "y": 420.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"d7d7b15e9a1645289394\",\"layouts\":[{\"id\":0,\"position\":{\"x\":810,\"y\":42,\"z\":5000,\"width\":190,\"height\":90,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Pilot Profit (MU)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Pilot Profit (MU)\"},\"Name\":\"marketing_clean.Pilot Profit (MU)\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pilot profit (MU)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.00,
+          "width": 190.00,
+          "x": 810.00,
+          "y": 42.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"fbd0abf59f594189abc1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":690,\"y\":140,\"z\":11000,\"width\":320,\"height\":270,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Income_Band\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"},\"Name\":\"marketing_clean.Income_Band\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customers by Income band'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 320.00,
+          "x": 690.00,
+          "y": 140.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"ff3b8de6a1aa485194d2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":350,\"y\":140,\"z\":10000,\"width\":330,\"height\":270,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Marital_Status\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Marital_Status\"},\"Name\":\"marketing_clean.Marital_Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customers by Marital status'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 330.00,
+          "x": 350.00,
+          "y": 140.00,
+          "z": 10000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Distributions",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection2",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"08964874bb574991a7af\",\"layouts\":[{\"id\":0,\"position\":{\"x\":690,\"y\":498,\"z\":12000,\"width\":320,\"height\":212,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Income_Band\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Avg Web Visits per Month\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"},\"Name\":\"marketing_clean.Income_Band\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Web Visits per Month\"},\"Name\":\"marketing_clean.Avg Web Visits per Month\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Web visits by Income band'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 212.00,
+          "width": 320.00,
+          "x": 690.00,
+          "y": 498.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"165b2737ec134c028aef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":690,\"y\":42,\"z\":6000,\"width\":320,\"height\":220,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Spending_Bin\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Spending_Bin\"},\"Name\":\"marketing_clean.Spending_Bin\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Spending_Bin\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total spending (100 MU bins)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 220.00,
+          "width": 320.00,
+          "x": 690.00,
+          "y": 42.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"263c43e7400444019cf7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":200,\"z\":2000,\"width\":250,\"height\":170,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Marital_Status\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Marital_Status\"},\"Name\":\"marketing_clean.Marital_Status\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Marital_Status'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 170.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 200.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"489e2633167d4200a0d0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":536,\"z\":13000,\"width\":250,\"height\":174,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Has_Children\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Campaign Response Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Has_Children\"},\"Name\":\"marketing_clean.Has_Children\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Campaign Response Rate\"},\"Name\":\"marketing_clean.Campaign Response Rate\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Has_Children\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Response rate: children (1) vs none (0)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 174.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 536.00,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"506241aefed14a61a7bf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":350,\"y\":42,\"z\":5000,\"width\":330,\"height\":220,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Income_Bin\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Bin\"},\"Name\":\"marketing_clean.Income_Bin\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Bin\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Income (10k bins)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 220.00,
+          "width": 330.00,
+          "x": 350.00,
+          "y": 42.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"52422a0ad09649b68ee5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":42,\"z\":1000,\"width\":250,\"height\":150,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Education\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"},\"Name\":\"marketing_clean.Education\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Education'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 42.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"5d619826a18f4ba8aa92\",\"layouts\":[{\"id\":0,\"position\":{\"x\":350,\"y\":270,\"z\":8000,\"width\":330,\"height\":220,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Tenure_Bin\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Tenure_Bin\"},\"Name\":\"marketing_clean.Tenure_Bin\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Tenure_Bin\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customer tenure (2-month bins)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 220.00,
+          "width": 330.00,
+          "x": 350.00,
+          "y": 270.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"62f721fce6784aad8c5d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":350,\"y\":498,\"z\":11000,\"width\":330,\"height\":212,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Total_Children\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Avg Spending per Customer\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total_Children\"},\"Name\":\"marketing_clean.Total_Children\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Spending per Customer\"},\"Name\":\"marketing_clean.Avg Spending per Customer\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total_Children\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg spending by number of children'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 212.00,
+          "width": 330.00,
+          "x": 350.00,
+          "y": 498.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"8c1ca9d2868a4820b72d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":42,\"z\":4000,\"width\":330,\"height\":220,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Age_Bin\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Age_Bin\"},\"Name\":\"marketing_clean.Age_Bin\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Age_Bin\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Age (5-year bins)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 220.00,
+          "width": 330.00,
+          "x": 10.00,
+          "y": 42.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"9720bc10f8ad434387b7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":498,\"z\":10000,\"width\":330,\"height\":212,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Age_Band\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Avg Spending per Customer\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Age_Band\"},\"Name\":\"marketing_clean.Age_Band\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg Spending per Customer\"},\"Name\":\"marketing_clean.Avg Spending per Customer\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Age_Band\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Avg spending by Age band'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 212.00,
+          "width": 330.00,
+          "x": 10.00,
+          "y": 498.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"9fbd556b1d7f42658472\",\"layouts\":[{\"id\":0,\"position\":{\"x\":690,\"y\":270,\"z\":9000,\"width\":320,\"height\":220,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.WebVisits_Bin\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"WebVisits_Bin\"},\"Name\":\"marketing_clean.WebVisits_Bin\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"WebVisits_Bin\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Web visits per month'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 220.00,
+          "width": 320.00,
+          "x": 690.00,
+          "y": 270.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"cd85fa42d36d461cb786\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":378,\"z\":3000,\"width\":250,\"height\":150,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Income_Band\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"},\"Name\":\"marketing_clean.Income_Band\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Income_Band'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 378.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"f005c4f90172407b8a53\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":270,\"z\":7000,\"width\":330,\"height\":220,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Recency_Bin\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Recency_Bin\"},\"Name\":\"marketing_clean.Recency_Bin\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Recency_Bin\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}},\"concatenateLabels\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Recency (10-day bins)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 220.00,
+          "width": 330.00,
+          "x": 10.00,
+          "y": 270.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"fe27de5aa4cd4fcdb797\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":5,\"z\":0,\"width\":900,\"height\":32,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Distributions of the numerical variables (histograms = customers per bin)\",\"textStyle\":{\"fontSize\":\"13pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 32.00,
+          "width": 900.00,
+          "x": 10.00,
+          "y": 5.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Relationships",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection3",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"2be85f0a1b164d8eb806\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":42,\"z\":4000,\"width\":500,\"height\":330,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.ID\",\"active\":true}],\"X\":[{\"queryRef\":\"Sum(marketing_clean.Income)\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(marketing_clean.Total_Spending)\"}],\"Series\":[{\"queryRef\":\"marketing_clean.Living_With\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"ID\"},\"Name\":\"marketing_clean.ID\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.Income)\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total_Spending\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.Total_Spending)\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Living_With\"},\"Name\":\"marketing_clean.Living_With\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Income vs Total spending (colour: living with partner / alone)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 500.00,
+          "x": 10.00,
+          "y": 42.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"35f87eb752d049c4a210\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":378,\"z\":3000,\"width\":250,\"height\":150,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Income_Band\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Band\"},\"Name\":\"marketing_clean.Income_Band\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Income_Band'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 378.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"4c4ae50c44f54d4a8d59\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":5,\"z\":0,\"width\":900,\"height\":32,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Relationships between variables\",\"textStyle\":{\"fontSize\":\"13pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 32.00,
+          "width": 900.00,
+          "x": 10.00,
+          "y": 5.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"5fd0232d13874be1a718\",\"layouts\":[{\"id\":0,\"position\":{\"x\":720,\"y\":380,\"z\":7000,\"width\":290,\"height\":330,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.ID\",\"active\":true}],\"X\":[{\"queryRef\":\"Sum(marketing_clean.Age)\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(marketing_clean.MntWines)\"}],\"Size\":[{\"queryRef\":\"Sum(marketing_clean.Income)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"ID\"},\"Name\":\"marketing_clean.ID\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Age\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.Age)\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MntWines\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.MntWines)\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.Income)\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Age vs wine spending (size = income)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 290.00,
+          "x": 720.00,
+          "y": 380.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"aa129ce1df564e83bc84\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":200,\"z\":2000,\"width\":250,\"height\":170,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Marital_Status\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Marital_Status\"},\"Name\":\"marketing_clean.Marital_Status\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Marital_Status'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 170.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 200.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"af0165d45dd24a3594a9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":42,\"z\":1000,\"width\":250,\"height\":150,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Education\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Education\"},\"Name\":\"marketing_clean.Education\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Education'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 250.00,
+          "x": 1020.00,
+          "y": 42.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"c175fec332fa47fbbbe2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":380,\"z\":6000,\"width\":700,\"height\":330,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Correlation.Var1\",\"active\":true}],\"Columns\":[{\"queryRef\":\"Correlation.Var2\",\"active\":true}],\"Values\":[{\"queryRef\":\"Correlation.Avg r\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Correlation\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Var1\"},\"Name\":\"Correlation.Var1\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Var2\"},\"Name\":\"Correlation.Var2\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Avg r\"},\"Name\":\"Correlation.Avg r\",\"NativeReferenceName\":\"Avg r\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Correlation matrix (Pearson r, computed in Power Query)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 700.00,
+          "x": 10.00,
+          "y": 380.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"c2c68a0feef948b490c7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":42,\"z\":5000,\"width\":490,\"height\":330,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.ID\",\"active\":true}],\"X\":[{\"queryRef\":\"Sum(marketing_clean.NumWebVisitsMonth)\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(marketing_clean.Total_Spending)\"}],\"Series\":[{\"queryRef\":\"marketing_clean.Has_Children\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"ID\"},\"Name\":\"marketing_clean.ID\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"NumWebVisitsMonth\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.NumWebVisitsMonth)\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total_Spending\"}},\"Function\":0},\"Name\":\"Sum(marketing_clean.Total_Spending)\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Has_Children\"},\"Name\":\"marketing_clean.Has_Children\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"valueAxis\":[{\"properties\":{\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Web visits per month vs Total spending'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 490.00,
+          "x": 520.00,
+          "y": 42.00,
+          "z": 5000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Data quality",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection4",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"56262058f97a463cacc3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":5,\"z\":0,\"width\":1200,\"height\":32,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Data preprocessing in Power Query - every step and the rows / values it affected (raw 2,240 rows -> cleaned 2,054 rows)\",\"textStyle\":{\"fontSize\":\"13pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 32.00,
+          "width": 1200.00,
+          "x": 10.00,
+          "y": 5.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"92dd649aa7824dc3ab3f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":42,\"z\":1000,\"width\":1260,\"height\":400,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Cleaning_Log.Step\"},{\"queryRef\":\"Cleaning_Log.Name\"},{\"queryRef\":\"Cleaning_Log.Detail\"},{\"queryRef\":\"Cleaning_Log.Rows or values affected\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"Cleaning_Log\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Step\"},\"Name\":\"Cleaning_Log.Step\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Name\"},\"Name\":\"Cleaning_Log.Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Detail\"},\"Name\":\"Cleaning_Log.Detail\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Rows or values affected\"},\"Name\":\"Cleaning_Log.Rows or values affected\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Step\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cleaning log (also the Applied Steps of the marketing_clean query)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 400.00,
+          "width": 1260.00,
+          "x": 10.00,
+          "y": 42.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"9f28df3b4de24407951e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":320,\"y\":450,\"z\":3000,\"width\":460,\"height\":260,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Income_Imputed\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Imputed\"},\"Name\":\"marketing_clean.Income_Imputed\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Income_Imputed\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Imputed income flag (1 = median imputed)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 460.00,
+          "x": 320.00,
+          "y": 450.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"bb34152279104b57b0c3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":790,\"y\":450,\"z\":4000,\"width\":480,\"height\":260,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"marketing_clean.Marital_Status\",\"active\":true}],\"Y\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Marital_Status\"},\"Name\":\"marketing_clean.Marital_Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Marital status after standardisation (5 categories)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 480.00,
+          "x": 790.00,
+          "y": 450.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"ef7930bcaca347c689e9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":450,\"z\":2000,\"width\":300,\"height\":90,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"marketing_clean.Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"marketing_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Customers\"},\"Name\":\"marketing_clean.Customers\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Customers after cleaning'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 90.00,
+          "width": 300.00,
+          "x": 10.00,
+          "y": 450.00,
+          "z": 2000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

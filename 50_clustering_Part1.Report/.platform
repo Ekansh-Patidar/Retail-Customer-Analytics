@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "50_clustering_Part1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cc4a3221-5d03-4163-abca-c9216ea52d60"
+  }
+}

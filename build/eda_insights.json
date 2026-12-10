@@ -1,0 +1,88 @@
+{
+ "n": 2054,
+ "corr_income_spend": 0.7823065492201786,
+ "corr_webvisits_spend": -0.4897028092715546,
+ "corr_kids_spend": -0.5613778568037118,
+ "corr_teen_deals": 0.3771807737292545,
+ "top20_income_spend_share": 0.46691863867679373,
+ "spend_by_children": {
+  "0": 1119.5,
+  "1": 471.4,
+  "2": 247.8,
+  "3": 279.5
+ },
+ "share_by_children": {
+  "0": 0.28,
+  "1": 0.507,
+  "2": 0.189,
+  "3": 0.023
+ },
+ "deals_by_children": {
+  "0": 1.15,
+  "1": 2.49,
+  "2": 3.54,
+  "3": 3.67
+ },
+ "wine_share": 0.5014960169101691,
+ "meat_share": 0.27659895587894107,
+ "store_share": 0.4606335895644072,
+ "web_share": 0.3270828480472086,
+ "catalog_share": 0.2122835623883842,
+ "response_rate": 0.15238558909444985,
+ "response_by_education": {
+  "2nd Cycle": 0.118,
+  "Basic": 0.041,
+  "Graduation": 0.138,
+  "Master": 0.158,
+  "PhD": 0.207
+ },
+ "response_by_marital": {
+  "Divorced": 0.2,
+  "Married": 0.116,
+  "Single": 0.229,
+  "Together": 0.106,
+  "Widow": 0.268
+ },
+ "response_by_children": {
+  "0": 0.276,
+  "1": 0.104,
+  "2": 0.113,
+  "3": 0.042
+ },
+ "response_by_living": {
+  "Alone": 0.224,
+  "Partner": 0.112
+ },
+ "response_prev_cmp": {
+  "0": 0.085,
+  "1": 0.314,
+  "2": 0.63
+ },
+ "education_share": {
+  "Graduation": 0.501,
+  "PhD": 0.219,
+  "Master": 0.166,
+  "2nd Cycle": 0.091,
+  "Basic": 0.024
+ },
+ "graduate_plus_share": 0.8855890944498539,
+ "partner_share": 0.6397273612463485,
+ "age_median": 44.0,
+ "age_iqr": [
+  37.0,
+  55.0
+ ],
+ "income_median": 51523.5,
+ "spend_median": 397.0,
+ "spend_mean": 606.4464459591042,
+ "high_web_visits_spend": 322.08409986859397,
+ "low_web_visits_spend": 1110.9312977099237,
+ "recency_corr_response": -0.20325450766502162,
+ "resp_recent": 0.24360902255639097,
+ "resp_old": 0.08375634517766498,
+ "tenure_corr_response": 0.18935501153964254,
+ "basic_edu_income": 20194.0,
+ "phd_income": 54880.0,
+ "basic_edu_spend": 57.0,
+ "phd_spend": 480.0
+}

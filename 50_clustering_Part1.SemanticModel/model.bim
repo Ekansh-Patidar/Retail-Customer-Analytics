@@ -1,0 +1,1078 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"marketing_clean\", \"Correlation\", \"Cleaning_Log\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Language": "en-US",
+            "Version": "1.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-GB",
+    "tables": [
+      {
+        "name": "marketing_clean",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "ID",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "153f81de-7038-4854-bcf2-1fcc72f85bd9",
+            "sourceColumn": "ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year_Birth",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "c04a2657-4a9d-414e-8a8f-1a9d8e25582a",
+            "sourceColumn": "Year_Birth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Kidhome",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "323763bc-52c7-4497-b9cc-e70b70b18bd0",
+            "sourceColumn": "Kidhome",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Teenhome",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "5e95a61a-d9dd-458c-8476-bfd1859ca906",
+            "sourceColumn": "Teenhome",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recency",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "72c208a6-e925-4e78-b075-deeceb8a8683",
+            "sourceColumn": "Recency",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MntWines",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "05e3f016-93f4-45b0-9f5c-93bc535baae7",
+            "sourceColumn": "MntWines",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MntFruits",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b626ed93-7f01-4d9b-9f39-cab4b1cc141c",
+            "sourceColumn": "MntFruits",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MntMeatProducts",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "fefa4d6d-f3e4-450f-a2e9-f27b68b16e93",
+            "sourceColumn": "MntMeatProducts",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MntFishProducts",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b8872a2f-a27a-4dd4-9c7a-a29a68995e86",
+            "sourceColumn": "MntFishProducts",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MntSweetProducts",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "77cb7592-4020-4368-be70-adf1a796a150",
+            "sourceColumn": "MntSweetProducts",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MntGoldProds",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "fba3333e-30dc-49f9-99b1-085d07b9aade",
+            "sourceColumn": "MntGoldProds",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NumDealsPurchases",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "798edeb1-242b-421a-bbce-bef7f836e71c",
+            "sourceColumn": "NumDealsPurchases",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NumWebPurchases",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "31ae457e-af5c-45da-a8e8-62c6bab47f29",
+            "sourceColumn": "NumWebPurchases",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NumCatalogPurchases",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "99bf2003-4cee-4207-bb49-38930bf2f50d",
+            "sourceColumn": "NumCatalogPurchases",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NumStorePurchases",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e7272b40-b57a-4d2c-9b31-fd3b60375856",
+            "sourceColumn": "NumStorePurchases",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "NumWebVisitsMonth",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "38d48179-1e46-43e4-bf65-0505ace705f3",
+            "sourceColumn": "NumWebVisitsMonth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AcceptedCmp3",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "3587f138-f265-44bd-9ab0-2ba730000948",
+            "sourceColumn": "AcceptedCmp3",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AcceptedCmp4",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "5fd6f0c2-0d59-4284-9a71-e84bb5e4dee4",
+            "sourceColumn": "AcceptedCmp4",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AcceptedCmp5",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f959a675-c293-447c-b4a6-3c47241351fd",
+            "sourceColumn": "AcceptedCmp5",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AcceptedCmp1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "7bd32d17-abb4-4155-bcaf-a2c94df3217f",
+            "sourceColumn": "AcceptedCmp1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AcceptedCmp2",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "70518f41-9824-4fca-846f-e293e6e73358",
+            "sourceColumn": "AcceptedCmp2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Complain",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "73d0406c-8f9f-4721-b493-68e07a3fe8a1",
+            "sourceColumn": "Complain",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Response",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "d43a26be-a42b-4432-acaa-760a5e1cc69e",
+            "sourceColumn": "Response",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Income_Imputed",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "4cbd8c50-8221-47c3-83a3-e30454f774dd",
+            "sourceColumn": "Income_Imputed",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Education_Level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "a4daec53-1d3e-422a-ae0b-347d5081f195",
+            "sourceColumn": "Education_Level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "d78cf055-b17c-4133-9402-174c4e99bdca",
+            "sourceColumn": "Age",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Customer_Tenure_Days",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f188a98e-adf6-4683-aa9f-9657e777a335",
+            "sourceColumn": "Customer_Tenure_Days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total_Spending",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "870ada6d-dca6-4f28-9b90-e7a0c0bf5d65",
+            "sourceColumn": "Total_Spending",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total_Purchases",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "96f158d5-b54c-4d96-92ab-96ba680077b5",
+            "sourceColumn": "Total_Purchases",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total_Children",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "dee06d8f-696a-4f9d-9cd6-7d5b2b1a9206",
+            "sourceColumn": "Total_Children",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Has_Children",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "0bf35532-0b4e-4440-aea8-dad6cdce9117",
+            "sourceColumn": "Has_Children",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Household_Size",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "602c9c78-8f0b-47dc-925d-b2a5025103ba",
+            "sourceColumn": "Household_Size",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Income_Band_Order",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e3e4a2ae-9d93-49dc-abbe-a1a4b0b39a55",
+            "sourceColumn": "Income_Band_Order",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age_Band_Order",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "37f56560-cbb2-4333-8ac8-7da02143ef47",
+            "sourceColumn": "Age_Band_Order",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Total_Accepted_Cmp",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "da183837-d719-456b-ab5d-455af8639565",
+            "sourceColumn": "Total_Accepted_Cmp",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age_Bin",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "2b68d1f3-5f3f-4de6-a5c7-d4b7b6061d6c",
+            "sourceColumn": "Age_Bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Income_Bin",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "3804d3f1-b99e-4b6b-a2f2-f94b70919057",
+            "sourceColumn": "Income_Bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Spending_Bin",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8e6ba7ab-1037-498a-8a17-259e5d1aadc8",
+            "sourceColumn": "Spending_Bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recency_Bin",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "02066a28-79f9-424d-8eb7-18e325ea7ad6",
+            "sourceColumn": "Recency_Bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Tenure_Bin",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e54b72b2-aad0-43db-91d8-5f2419878076",
+            "sourceColumn": "Tenure_Bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "WebVisits_Bin",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b861cc93-7eeb-44e3-bbc6-61c0b3ebd60f",
+            "sourceColumn": "WebVisits_Bin",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Income",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "23a9f623-425a-465d-9470-b5a2aa613c58",
+            "sourceColumn": "Income",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Customer_Tenure_Months",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "952e8e6e-c654-47db-91d9-84fd0cf3f894",
+            "sourceColumn": "Customer_Tenure_Months",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Spend_per_Purchase",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0.00",
+            "lineageTag": "a0542d47-8d8b-46ec-9691-167ffc45c52b",
+            "sourceColumn": "Spend_per_Purchase",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Education",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "288fcf45-95f7-42d3-9057-57314e13847e",
+            "sortByColumn": "Education_Level",
+            "sourceColumn": "Education",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Marital_Status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "629b9687-960b-41f8-84ed-66cd40055c5c",
+            "sourceColumn": "Marital_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Living_With",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a3afda58-e445-40b9-8a6b-04f41c68ec10",
+            "sourceColumn": "Living_With",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Income_Band",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "16592dfb-1b28-47eb-9bc2-211ce57ac7fe",
+            "sortByColumn": "Income_Band_Order",
+            "sourceColumn": "Income_Band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age_Band",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "bd815254-0f30-4eed-a0d5-c012c077eb6b",
+            "sortByColumn": "Age_Band_Order",
+            "sourceColumn": "Age_Band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Dt_Customer",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "6c1ddfc8-4b3b-45a3-9081-f78aa313782d",
+            "sourceColumn": "Dt_Customer",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "2b838972-ad45-4ef4-bc77-7f7ce8315fd7",
+        "measures": [
+          {
+            "name": "Customers",
+            "expression": "COUNTROWS(marketing_clean)",
+            "formatString": "#,0",
+            "lineageTag": "53f58d0d-cdf9-49d1-a6fe-5524fcc72bf1"
+          },
+          {
+            "name": "Responders",
+            "expression": "SUM(marketing_clean[Response])",
+            "formatString": "#,0",
+            "lineageTag": "3fd40bf0-487a-4843-9f38-5e17dc3dccb6"
+          },
+          {
+            "name": "Campaign Response Rate",
+            "expression": "DIVIDE([Responders], [Customers])",
+            "formatString": "0.0%",
+            "lineageTag": "805b09af-f637-46aa-a59d-ac07c5ec175e"
+          },
+          {
+            "name": "Total Spending",
+            "expression": "SUM(marketing_clean[Total_Spending])",
+            "formatString": "#,0",
+            "lineageTag": "33068748-459c-4a55-a97a-c8ec1256d05c"
+          },
+          {
+            "name": "Avg Spending per Customer",
+            "expression": "AVERAGE(marketing_clean[Total_Spending])",
+            "formatString": "#,0.0",
+            "lineageTag": "58b42eb6-b396-4ea0-92ed-b99351b893b6"
+          },
+          {
+            "name": "Avg Income",
+            "expression": "AVERAGE(marketing_clean[Income])",
+            "formatString": "#,0",
+            "lineageTag": "8fb45d8d-9915-4220-ad9c-a6dcd1f25aa5"
+          },
+          {
+            "name": "Pilot Profit (MU)",
+            "expression": "[Responders] * 11 - [Customers] * 3",
+            "formatString": "#,0",
+            "lineageTag": "066d2ebd-7955-4837-81b6-cb5152f74c97"
+          },
+          {
+            "name": "Avg Accepted Previous Campaigns",
+            "expression": "AVERAGE(marketing_clean[Total_Accepted_Cmp])",
+            "formatString": "0.00",
+            "lineageTag": "36ffce95-f81a-43ed-ac66-554435003084"
+          },
+          {
+            "name": "Share of Customers",
+            "expression": "DIVIDE([Customers], CALCULATE(COUNTROWS(marketing_clean), ALLSELECTED(marketing_clean)))",
+            "formatString": "0.0%",
+            "lineageTag": "d8968ab1-2a95-4ef8-abff-3b2ed7c41999"
+          },
+          {
+            "name": "Avg Web Visits per Month",
+            "expression": "AVERAGE(marketing_clean[NumWebVisitsMonth])",
+            "formatString": "0.0",
+            "lineageTag": "ab2c9299-4c64-451f-b120-c66b836e034a"
+          },
+          {
+            "name": "Avg Recency (days)",
+            "expression": "AVERAGE(marketing_clean[Recency])",
+            "formatString": "0.0",
+            "lineageTag": "d5c9b072-4ece-4c77-9d33-af4f8835487c"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "marketing_clean",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    // 1. Load (tab separated, 2240 rows x 29 columns)",
+                "    Source = Csv.Document(File.Contents(\"C:\\path\\to\\Retail-Customer-Analytics\\datasets\\Dataset1\\marketing_campaign.csv\"), [Delimiter = \"#(tab)\", Columns = 29, Encoding = 65001, QuoteStyle = QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    #\"Changed Types\" = Table.TransformColumnTypes(#\"Promoted Headers\", {{\"ID\", Int64.Type}, {\"Year_Birth\", Int64.Type}, {\"Kidhome\", Int64.Type}, {\"Teenhome\", Int64.Type}, {\"Recency\", Int64.Type}, {\"MntWines\", Int64.Type}, {\"MntFruits\", Int64.Type}, {\"MntMeatProducts\", Int64.Type}, {\"MntFishProducts\", Int64.Type}, {\"MntSweetProducts\", Int64.Type}, {\"MntGoldProds\", Int64.Type}, {\"NumDealsPurchases\", Int64.Type}, {\"NumWebPurchases\", Int64.Type}, {\"NumCatalogPurchases\", Int64.Type}, {\"NumStorePurchases\", Int64.Type}, {\"NumWebVisitsMonth\", Int64.Type}, {\"AcceptedCmp3\", Int64.Type}, {\"AcceptedCmp4\", Int64.Type}, {\"AcceptedCmp5\", Int64.Type}, {\"AcceptedCmp1\", Int64.Type}, {\"AcceptedCmp2\", Int64.Type}, {\"Complain\", Int64.Type}, {\"Z_CostContact\", Int64.Type}, {\"Z_Revenue\", Int64.Type}, {\"Response\", Int64.Type}, {\"Education\", type text}, {\"Marital_Status\", type text}, {\"Income\", type number}, {\"Dt_Customer\", type text}}),",
+                "    // 2. Parse Dt_Customer (dd-mm-yyyy -> date, day-first locale)",
+                "    #\"Parse Dt_Customer\" = Table.TransformColumnTypes(#\"Changed Types\", {{\"Dt_Customer\", type date}}, \"en-GB\"),",
+                "    // 3. Remove duplicate customers: identical on all columns except ID (182 rows)",
+                "    #\"Remove duplicates\" = Table.Distinct(#\"Parse Dt_Customer\", List.RemoveItems(Table.ColumnNames(#\"Parse Dt_Customer\"), {\"ID\"})),",
+                "    // 4. Remove implausible birth years < 1920 (3 rows: 1893, 1899, 1900)",
+                "    #\"Remove implausible Year_Birth\" = Table.SelectRows(#\"Remove duplicates\", each [Year_Birth] >= 1920),",
+                "    // 5. Remove extreme income > 200,000 (1 row: 666,666); nulls are kept for imputation",
+                "    #\"Remove extreme Income\" = Table.SelectRows(#\"Remove implausible Year_Birth\", each [Income] = null or [Income] <= 200000),",
+                "    // 6. Impute missing income with the median (24 values; median = 51,523.5) and flag the rows",
+                "    IncomeMedian = List.Median(List.RemoveNulls(#\"Remove extreme Income\"[Income])),",
+                "    #\"Flag imputed income\" = Table.AddColumn(#\"Remove extreme Income\", \"Income_Imputed\", each if [Income] = null then 1 else 0, Int64.Type),",
+                "    #\"Impute Income\" = Table.ReplaceValue(#\"Flag imputed income\", null, IncomeMedian, Replacer.ReplaceValue, {\"Income\"}),",
+                "    // 7. Standardise categories: Alone / Absurd / YOLO -> Single (7 values); \"2n Cycle\" -> \"2nd Cycle\" (186 values)",
+                "    #\"Standardise Marital_Status\" = Table.ReplaceValue(#\"Impute Income\", each [Marital_Status], each if List.Contains({\"Alone\", \"Absurd\", \"YOLO\"}, [Marital_Status]) then \"Single\" else [Marital_Status], Replacer.ReplaceValue, {\"Marital_Status\"}),",
+                "    #\"Standardise Education\" = Table.ReplaceValue(#\"Standardise Marital_Status\", \"2n Cycle\", \"2nd Cycle\", Replacer.ReplaceText, {\"Education\"}),",
+                "    #\"Add Education_Level\" = Table.AddColumn(#\"Standardise Education\", \"Education_Level\", each if [Education] = \"Basic\" then 0 else if [Education] = \"2nd Cycle\" then 1 else if [Education] = \"Graduation\" then 2 else if [Education] = \"Master\" then 3 else 4, Int64.Type),",
+                "    // 8. Derived features relative to the fixed reference date = latest enrolment date in the data (29-06-2014)",
+                "    RefDate = List.Max(#\"Add Education_Level\"[Dt_Customer]),",
+                "    #\"Add Age\" = Table.AddColumn(#\"Add Education_Level\", \"Age\", each Date.Year(RefDate) - [Year_Birth], Int64.Type),",
+                "    #\"Add Customer_Tenure_Days\" = Table.AddColumn(#\"Add Age\", \"Customer_Tenure_Days\", each Duration.Days(RefDate - [Dt_Customer]), Int64.Type),",
+                "    #\"Add Customer_Tenure_Months\" = Table.AddColumn(#\"Add Customer_Tenure_Days\", \"Customer_Tenure_Months\", each Number.Round([Customer_Tenure_Days] / 30.4375, 1), type number),",
+                "    #\"Add Total_Spending\" = Table.AddColumn(#\"Add Customer_Tenure_Months\", \"Total_Spending\", each [MntWines] + [MntFruits] + [MntMeatProducts] + [MntFishProducts] + [MntSweetProducts] + [MntGoldProds], Int64.Type),",
+                "    #\"Add Total_Purchases\" = Table.AddColumn(#\"Add Total_Spending\", \"Total_Purchases\", each [NumWebPurchases] + [NumCatalogPurchases] + [NumStorePurchases], Int64.Type),",
+                "    #\"Add Total_Children\" = Table.AddColumn(#\"Add Total_Purchases\", \"Total_Children\", each [Kidhome] + [Teenhome], Int64.Type),",
+                "    #\"Add Has_Children\" = Table.AddColumn(#\"Add Total_Children\", \"Has_Children\", each if [Total_Children] > 0 then 1 else 0, Int64.Type),",
+                "    #\"Add Living_With\" = Table.AddColumn(#\"Add Has_Children\", \"Living_With\", each if [Marital_Status] = \"Married\" or [Marital_Status] = \"Together\" then \"Partner\" else \"Alone\", type text),",
+                "    #\"Add Household_Size\" = Table.AddColumn(#\"Add Living_With\", \"Household_Size\", each [Total_Children] + (if [Living_With] = \"Partner\" then 2 else 1), Int64.Type),",
+                "    #\"Add Income_Band\" = Table.AddColumn(#\"Add Household_Size\", \"Income_Band\", each if [Income] < 30000 then \"<30k\" else if [Income] < 50000 then \"30-50k\" else if [Income] < 70000 then \"50-70k\" else if [Income] < 90000 then \"70-90k\" else \"90k+\", type text),",
+                "    #\"Add Income_Band_Order\" = Table.AddColumn(#\"Add Income_Band\", \"Income_Band_Order\", each if [Income] < 30000 then 1 else if [Income] < 50000 then 2 else if [Income] < 70000 then 3 else if [Income] < 90000 then 4 else 5, Int64.Type),",
+                "    #\"Add Age_Band\" = Table.AddColumn(#\"Add Income_Band_Order\", \"Age_Band\", each if [Age] < 30 then \"<30\" else if [Age] < 40 then \"30-39\" else if [Age] < 50 then \"40-49\" else if [Age] < 60 then \"50-59\" else if [Age] < 70 then \"60-69\" else \"70+\", type text),",
+                "    #\"Add Age_Band_Order\" = Table.AddColumn(#\"Add Age_Band\", \"Age_Band_Order\", each if [Age] < 30 then 1 else if [Age] < 40 then 2 else if [Age] < 50 then 3 else if [Age] < 60 then 4 else if [Age] < 70 then 5 else 6, Int64.Type),",
+                "    #\"Add Spend_per_Purchase\" = Table.AddColumn(#\"Add Age_Band_Order\", \"Spend_per_Purchase\", each if [Total_Purchases] = 0 then 0 else Number.Round([Total_Spending] / [Total_Purchases], 2), type number),",
+                "    #\"Add Total_Accepted_Cmp\" = Table.AddColumn(#\"Add Spend_per_Purchase\", \"Total_Accepted_Cmp\", each [AcceptedCmp1] + [AcceptedCmp2] + [AcceptedCmp3] + [AcceptedCmp4] + [AcceptedCmp5], Int64.Type),",
+                "    // 9. Histogram bins (lower edge of each bin)",
+                "    #\"Add Age_Bin\" = Table.AddColumn(#\"Add Total_Accepted_Cmp\", \"Age_Bin\", each Number.RoundDown([Age] / 5) * 5, Int64.Type),",
+                "    #\"Add Income_Bin\" = Table.AddColumn(#\"Add Age_Bin\", \"Income_Bin\", each Number.RoundDown([Income] / 10000) * 10000, Int64.Type),",
+                "    #\"Add Spending_Bin\" = Table.AddColumn(#\"Add Income_Bin\", \"Spending_Bin\", each Number.RoundDown([Total_Spending] / 100) * 100, Int64.Type),",
+                "    #\"Add Recency_Bin\" = Table.AddColumn(#\"Add Spending_Bin\", \"Recency_Bin\", each Number.RoundDown([Recency] / 10) * 10, Int64.Type),",
+                "    #\"Add Tenure_Bin\" = Table.AddColumn(#\"Add Recency_Bin\", \"Tenure_Bin\", each Number.RoundDown([Customer_Tenure_Months] / 2) * 2, Int64.Type),",
+                "    #\"Add WebVisits_Bin\" = Table.AddColumn(#\"Add Tenure_Bin\", \"WebVisits_Bin\", each [NumWebVisitsMonth], Int64.Type),",
+                "    // 10. Drop the constant columns (3 MU per contact, 11 MU per acceptance are used as constants in Section 3)",
+                "    #\"Drop constant columns\" = Table.RemoveColumns(#\"Add WebVisits_Bin\", {\"Z_CostContact\", \"Z_Revenue\"})",
+                "in",
+                "    #\"Drop constant columns\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Correlation",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Var1",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5884726d-17c5-478d-a08c-1fde811202ea",
+            "sortByColumn": "Var1_Order",
+            "sourceColumn": "Var1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Var2",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c3b81ed1-5dad-49cb-a89a-9b0c474c3ffa",
+            "sortByColumn": "Var2_Order",
+            "sourceColumn": "Var2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "r",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "0.00",
+            "lineageTag": "de1caa32-9b83-48f1-941f-773ad28cd506",
+            "sourceColumn": "r",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Var1_Order",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "85da6471-770e-455d-8530-19095f02bf57",
+            "sourceColumn": "Var1_Order",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Var2_Order",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "470904fb-47d0-417a-b165-dc4041810d57",
+            "sourceColumn": "Var2_Order",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "4c4e8446-a8e3-4a33-b614-3c8eb7522dc4",
+        "measures": [
+          {
+            "name": "Avg r",
+            "expression": "AVERAGE ( 'Correlation'[r] )",
+            "formatString": "0.00",
+            "lineageTag": "b411df58-b3f1-4bce-bc57-37de8926114b"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Correlation",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Src = marketing_clean,",
+                "    Cols = {\"Income\", \"Age\", \"Recency\", \"Total_Spending\", \"Total_Purchases\", \"NumWebVisitsMonth\", \"NumDealsPurchases\", \"NumWebPurchases\", \"NumCatalogPurchases\", \"NumStorePurchases\", \"Total_Children\", \"Customer_Tenure_Days\", \"Total_Accepted_Cmp\", \"Response\"},",
+                "    Pairs = List.Combine(List.Transform(Cols, (a) => List.Transform(Cols, (b) => [Var1 = a, Var2 = b]))),",
+                "    Corr = List.Transform(Pairs, (p) =>",
+                "        let x = List.Transform(Table.Column(Src, p[Var1]), Number.From),",
+                "            y = List.Transform(Table.Column(Src, p[Var2]), Number.From),",
+                "            c = List.Covariance(x, y),",
+                "            sx = Number.Sqrt(List.Covariance(x, x)),",
+                "            sy = Number.Sqrt(List.Covariance(y, y))",
+                "        in [Var1 = p[Var1], Var2 = p[Var2], r = Number.Round(c / (sx * sy), 3), Var1_Order = List.PositionOf(Cols, p[Var1]), Var2_Order = List.PositionOf(Cols, p[Var2])]),",
+                "    Out = Table.FromRecords(Corr, type table [Var1 = text, Var2 = text, r = number, Var1_Order = Int64.Type, Var2_Order = Int64.Type])",
+                "in",
+                "    Out"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cleaning_Log",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Step",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "fd2835bf-d685-4b04-8e66-e77f7c0aa555",
+            "sourceColumn": "Step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "cdc18b25-ae6c-4503-b347-4441b7d8bf1a",
+            "sourceColumn": "Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Detail",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "85a3535b-8ef7-4e1c-b70b-b62a60f68403",
+            "sourceColumn": "Detail",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rows or values affected",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "#,0",
+            "lineageTag": "59eec022-f0a6-43f4-9949-1e899b30056e",
+            "sourceColumn": "Rows or values affected",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "012442cb-dafc-4b34-946e-bfef8fc294e8",
+        "partitions": [
+          {
+            "name": "Cleaning_Log",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = #table(type table [Step = Int64.Type, Name = text, Detail = text, #\"Rows or values affected\" = Int64.Type], {{1, \"Load\", \"tab-delimited source, 2240 rows x 29 columns\", 2240}, {2, \"Parse Dt_Customer\", \"text dd-mm-yyyy -> date (locale must be set to day-first in Power Query)\", 2240}, {3, \"Remove duplicate customers\", \"rows identical on all 28 non-ID columns (same birth year, income, enrolment date, recency and every spend/purchase count) - almost surely the same customer entered twice\", 182}, {4, \"Remove implausible Year_Birth\", \"Year_Birth < 1920 (age > 94 at reference date 2014-06-29): [1893, 1899, 1900]\", 3}, {5, \"Remove extreme Income\", \"Income > 200,000 (value(s) [666666.0]; next largest = 162,397); clearly a data-entry placeholder\", 1}, {6, \"Impute missing Income\", \"replace null with the median income 51,523.5; flag column Income_Imputed added\", 24}, {7, \"Standardise Marital_Status\", \"Alone/Absurd/YOLO -> Single (Alone is a synonym; Absurd and YOLO are joke entries from people who did not declare a partner)\", 7}, {8, \"Standardise Education label\", \"'2n Cycle' -> '2nd Cycle' (typo); ordinal level Basic < 2nd Cycle < Graduation < Master < PhD\", 186}, {9, \"Derive features\", \"Age, Customer_Tenure_Days/Months, Total_Spending, Total_Purchases, Total_Children, Has_Children, Living_With, Household_Size, Income_Band, Age_Band, Spend_per_Purchase, Total_Accepted_Cmp; reference date = 2014-06-29 (latest Dt_Customer)\", 2054}, {10, \"Drop constant columns\", \"['Z_CostContact', 'Z_Revenue'] (Z_CostContact = 3 MU, Z_Revenue = 11 MU are kept as constants in Section 3)\", 2}, {11, \"Export\", \"50_marketing_cleaned.csv: 2054 rows x 42 columns\", 2054}})",
+                "in",
+                "    Source"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

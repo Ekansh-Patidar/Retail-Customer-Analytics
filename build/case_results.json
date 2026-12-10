@@ -1,0 +1,432 @@
+{
+ "pilot": {
+  "n": 2054,
+  "k": 313,
+  "rate": 0.15238558909444985,
+  "ci": [
+   0.13749276211034814,
+   0.16857627643955767
+  ],
+  "cost": 6162.0,
+  "revenue": 3443.0,
+  "profit": -2719.0,
+  "p_star": 0.2727272727272727,
+  "raw": {
+   "n": 2240,
+   "k": 334,
+   "profit": -3046.0
+  }
+ },
+ "assoc_tests": [
+  {
+   "attribute": "Total_Spending",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 376371.5,
+   "dof": NaN,
+   "p": 0.0,
+   "effect": "rank-biserial r",
+   "effect_size": 0.38135,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Has_Children",
+   "type": "categorical",
+   "test": "chi-square",
+   "statistic": 93.43687,
+   "dof": 1.0,
+   "p": 0.0,
+   "effect": "Cramer's V",
+   "effect_size": 0.21328,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Total_Children",
+   "type": "categorical",
+   "test": "chi-square",
+   "statistic": 96.47267,
+   "dof": 3.0,
+   "p": 0.0,
+   "effect": "Cramer's V",
+   "effect_size": 0.21672,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Recency",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 183555.0,
+   "dof": NaN,
+   "p": 0.0,
+   "effect": "rank-biserial r",
+   "effect_size": -0.32632,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Customer_Tenure_Days",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 355323.0,
+   "dof": NaN,
+   "p": 0.0,
+   "effect": "rank-biserial r",
+   "effect_size": 0.3041,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Total_Purchases",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 344281.5,
+   "dof": NaN,
+   "p": 0.0,
+   "effect": "rank-biserial r",
+   "effect_size": 0.26357,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Income",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 342645.0,
+   "dof": NaN,
+   "p": 0.0,
+   "effect": "rank-biserial r",
+   "effect_size": 0.25757,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Marital_Status",
+   "type": "categorical",
+   "test": "chi-square",
+   "statistic": 48.67186,
+   "dof": 4.0,
+   "p": 0.0,
+   "effect": "Cramer's V",
+   "effect_size": 0.15394,
+   "p_holm": 0.0,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "Education",
+   "type": "categorical",
+   "test": "chi-square",
+   "statistic": 18.55733,
+   "dof": 4.0,
+   "p": 0.00096,
+   "effect": "Cramer's V",
+   "effect_size": 0.09505,
+   "p_holm": 0.00384,
+   "significant_holm_0.05": true
+  },
+  {
+   "attribute": "NumDealsPurchases",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 255485.0,
+   "dof": NaN,
+   "p": 0.06501,
+   "effect": "rank-biserial r",
+   "effect_size": -0.06233,
+   "p_holm": 0.19503,
+   "significant_holm_0.05": false
+  },
+  {
+   "attribute": "Age",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 262423.0,
+   "dof": NaN,
+   "p": 0.29835,
+   "effect": "rank-biserial r",
+   "effect_size": -0.03686,
+   "p_holm": 0.5967,
+   "significant_holm_0.05": false
+  },
+  {
+   "attribute": "NumWebVisitsMonth",
+   "type": "numerical",
+   "test": "Mann-Whitney U",
+   "statistic": 277521.0,
+   "dof": NaN,
+   "p": 0.59772,
+   "effect": "rank-biserial r",
+   "effect_size": 0.01855,
+   "p_holm": 0.59772,
+   "significant_holm_0.05": false
+  }
+ ],
+ "segments": {
+  "table": [
+   {
+    "cluster": 0,
+    "persona": "Affluent big spenders",
+    "size": 710,
+    "responders": 152,
+    "response_rate": 0.2141,
+    "ci_low": 0.1855,
+    "ci_high": 0.2458,
+    "expected_profit_if_only_this_segment": -458.0,
+    "profit_per_contact": -0.6451,
+    "above_break_even": false
+   },
+   {
+    "cluster": 2,
+    "persona": "Established deal-seeking families",
+    "size": 495,
+    "responders": 88,
+    "response_rate": 0.1778,
+    "ci_low": 0.1466,
+    "ci_high": 0.2139,
+    "expected_profit_if_only_this_segment": -517.0,
+    "profit_per_contact": -1.0444,
+    "above_break_even": false
+   },
+   {
+    "cluster": 1,
+    "persona": "Budget-constrained low spenders",
+    "size": 849,
+    "responders": 73,
+    "response_rate": 0.086,
+    "ci_low": 0.0689,
+    "ci_high": 0.1068,
+    "expected_profit_if_only_this_segment": -1744.0,
+    "profit_per_contact": -2.0542,
+    "above_break_even": false
+   }
+  ],
+  "chi2": 52.378253741320094,
+  "p": 4.2286984271379875e-12,
+  "cramers_v": 0.15968910542089784,
+  "best_segments": [
+   0
+  ],
+  "profit_best": -458.0,
+  "profit_all": -2719.0,
+  "contacts_best": 710,
+  "responders_best": 152,
+  "pairwise": [
+   {
+    "pair": "0 vs 2",
+    "z": 1.5525,
+    "p": 0.1205,
+    "p_holm": 0.1205
+   },
+   {
+    "pair": "0 vs 1",
+    "z": 7.1679,
+    "p": 0.0,
+    "p_holm": 0.0
+   },
+   {
+    "pair": "2 vs 1",
+    "z": 4.9988,
+    "p": 0.0,
+    "p_holm": 0.0
+   }
+  ]
+ },
+ "leak": {
+  "auc_clean": 0.891059084327798,
+  "auc_leak": 1.0,
+  "ap_clean": 0.6284050718628755,
+  "ap_leak": 0.9999999999999999,
+  "univariate": {
+   "Total_Accepted_incl_pilot": 0.9565,
+   "Total_Accepted_Cmp": 0.7186,
+   "Total_Spending": 0.6907,
+   "Spend_per_Purchase": 0.6844,
+   "NumCatalogPurchases": 0.6843,
+   "MntMeatProducts": 0.6779,
+   "Recency": 0.6632,
+   "MntGoldProds": 0.6562,
+   "MntWines": 0.6555,
+   "Customer_Tenure_Days": 0.652,
+   "NumWebPurchases": 0.6356,
+   "Total_Children": 0.6347,
+   "Total_Purchases": 0.6318,
+   "Income": 0.6288,
+   "MntFruits": 0.619,
+   "AcceptedCmp5": 0.6161,
+   "Teenhome": 0.6144,
+   "MntSweetProducts": 0.6105,
+   "AcceptedCmp1": 0.6007,
+   "MntFishProducts": 0.5914,
+   "AcceptedCmp3": 0.5904,
+   "AcceptedCmp4": 0.562,
+   "Kidhome": 0.5569,
+   "NumStorePurchases": 0.5385,
+   "NumDealsPurchases": 0.5312,
+   "AcceptedCmp2": 0.5283,
+   "Age": 0.5184,
+   "NumWebVisitsMonth": 0.5093,
+   "Income_Imputed": 0.505,
+   "Complain": 0.5002
+  }
+ },
+ "models": [
+  {
+   "model": "Logistic regression",
+   "roc_auc": 0.8915,
+   "pr_auc": 0.6289,
+   "pr_auc_random": 0.1524,
+   "lift_over_random": 4.1269,
+   "brier": 0.0839
+  },
+  {
+   "model": "Random forest",
+   "roc_auc": 0.8741,
+   "pr_auc": 0.5636,
+   "pr_auc_random": 0.1524,
+   "lift_over_random": 3.6985,
+   "brier": 0.0922
+  }
+ ],
+ "curves": {
+  "Logistic regression": {
+   "i_opt": 378,
+   "thr": 0.2591904633068576,
+   "profit_opt": 1173.0,
+   "contacts_opt": 379,
+   "resp_opt": 210,
+   "profit_at_pstar": 1155.0,
+   "contacts_at_pstar": 363,
+   "resp_at_pstar": 204
+  },
+  "Random forest": {
+   "i_opt": 450,
+   "thr": 0.24731381673881686,
+   "profit_opt": 1012.0,
+   "contacts_opt": 451,
+   "resp_opt": 215,
+   "profit_at_pstar": 984.0,
+   "contacts_at_pstar": 398,
+   "resp_at_pstar": 198
+  }
+ },
+ "best_model": "Logistic regression",
+ "policies": [
+  {
+   "policy": "1. contact everyone",
+   "contacts": 2054,
+   "responders": 313,
+   "response_rate": 0.152,
+   "expected_profit": -2719.0
+  },
+  {
+   "policy": "2. contact no one",
+   "contacts": 0,
+   "responders": 0,
+   "response_rate": NaN,
+   "expected_profit": 0.0
+  },
+  {
+   "policy": "3. best segment(s) [0]",
+   "contacts": 710,
+   "responders": 152,
+   "response_rate": 0.214,
+   "expected_profit": -458.0
+  },
+  {
+   "policy": "4. model (Logistic regression, p\u0302 >= 0.259)",
+   "contacts": 379,
+   "responders": 210,
+   "response_rate": 0.554,
+   "expected_profit": 1173.0
+  },
+  {
+   "policy": "4b. model (Logistic regression, p\u0302 >= p* = 0.273)",
+   "contacts": 363,
+   "responders": 204,
+   "response_rate": 0.562,
+   "expected_profit": 1155.0
+  }
+ ],
+ "ci_recommended": [
+  933.975,
+  1400.0
+ ],
+ "ci_segment": [
+  -693.0,
+  -211.97500000000036
+ ],
+ "threshold": 0.2591904633068576,
+ "target_profile": {
+  "n": 379,
+  "share": 0.18451801363193768,
+  "by_cluster": {
+   "Affluent big spenders": 186,
+   "Established deal-seeking families": 118,
+   "Budget-constrained low spenders": 75
+  },
+  "by_cluster_share": {
+   "Affluent big spenders": 0.262,
+   "Budget-constrained low spenders": 0.088,
+   "Established deal-seeking families": 0.238
+  },
+  "median_income": 63207.0,
+  "median_spend": 1112.0,
+  "share_no_children": 0.5118733509234829,
+  "share_alone": 0.5435356200527705,
+  "median_recency": 27.0,
+  "share_prev_cmp": 0.6306068601583114,
+  "overall": {
+   "median_income": 51523.5,
+   "median_spend": 397.0,
+   "share_no_children": 0.2804284323271665,
+   "share_alone": 0.3602726387536514,
+   "share_prev_cmp": 0.20934761441090555
+  }
+ },
+ "lr_coef": {
+  "Recency": -0.8749,
+  "Education_Basic": -0.814,
+  "Marital_Status_Married": -0.753,
+  "Marital_Status_Together": -0.6823,
+  "NumStorePurchases": -0.5455,
+  "Teenhome": -0.4233,
+  "Spend_per_Purchase": -0.3535,
+  "Education_2nd Cycle": -0.2832,
+  "Cluster_1": -0.2521,
+  "Income_Imputed": -0.1839,
+  "Total_Children": -0.1465,
+  "Total_Purchases": -0.1441,
+  "Education_Graduation": -0.0971,
+  "MntWines": -0.0917,
+  "MntFishProducts": -0.0793,
+  "Complain": -0.0143,
+  "MntSweetProducts": 0.0347,
+  "Income": 0.0426,
+  "Cluster_2": 0.0869,
+  "NumCatalogPurchases": 0.1052,
+  "MntFruits": 0.1206,
+  "AcceptedCmp2": 0.146,
+  "Total_Spending": 0.1491,
+  "Age": 0.1495,
+  "NumWebPurchases": 0.151,
+  "AcceptedCmp4": 0.1628,
+  "Cluster_0": 0.169,
+  "NumDealsPurchases": 0.1775,
+  "MntGoldProds": 0.2123,
+  "AcceptedCmp1": 0.2182,
+  "Kidhome": 0.2262,
+  "NumWebVisitsMonth": 0.2731,
+  "AcceptedCmp5": 0.316,
+  "Education_Master": 0.3469,
+  "AcceptedCmp3": 0.3504,
+  "Marital_Status_Divorced": 0.397,
+  "Total_Accepted_Cmp": 0.4225,
+  "MntMeatProducts": 0.4719,
+  "Marital_Status_Widow": 0.5161,
+  "Marital_Status_Single": 0.5261,
+  "Customer_Tenure_Days": 0.7963,
+  "Education_PhD": 0.8512
+ }
+}

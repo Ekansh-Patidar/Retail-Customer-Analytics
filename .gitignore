@@ -1,0 +1,21 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Archives
+*.zip
+
+# Personal notes
+_analysis/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Build scratch: QA screenshots, test renders, logs, HTML sources of the PDFs
+build/qa_*.png
+build/pbi_shot*.png
+build/ds2_preview.png
+build/test.html
+build/test.pdf
+build/*.log
+build/*.html

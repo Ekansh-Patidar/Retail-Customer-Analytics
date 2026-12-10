@@ -1,0 +1,334 @@
+{
+ "features": [
+  "Income",
+  "Total_Spending",
+  "Total_Purchases",
+  "NumWebVisitsMonth",
+  "NumDealsPurchases",
+  "Recency",
+  "Age",
+  "Total_Children",
+  "Customer_Tenure_Days"
+ ],
+ "k_final": 3,
+ "verification": [
+  {
+   "k": 3,
+   "inertia_ours": 11179.1801,
+   "inertia_sklearn": 11179.1801,
+   "rel_diff": 0.0,
+   "ARI": 1.0,
+   "iters": 24,
+   "empty_events": 0
+  },
+  {
+   "k": 4,
+   "inertia_ours": 10343.8304,
+   "inertia_sklearn": 10344.3781,
+   "rel_diff": -0.0001,
+   "ARI": 0.9534,
+   "iters": 51,
+   "empty_events": 0
+  },
+  {
+   "k": 5,
+   "inertia_ours": 9612.9135,
+   "inertia_sklearn": 9612.1812,
+   "rel_diff": 0.0001,
+   "ARI": 0.9525,
+   "iters": 15,
+   "empty_events": 0
+  },
+  {
+   "k": 6,
+   "inertia_ours": 9067.4403,
+   "inertia_sklearn": 9067.4925,
+   "rel_diff": -0.0,
+   "ARI": 0.9899,
+   "iters": 19,
+   "empty_events": 0
+  }
+ ],
+ "selection": [
+  {
+   "k": 2,
+   "inertia": 13199.6033,
+   "silhouette": 0.2638,
+   "ARI_seeds": 0.9948,
+   "ARI_bootstrap": 0.9787,
+   "ARI_bootstrap_sd": 0.0158,
+   "min_cluster_size": 974,
+   "secs": 0.3699,
+   "inertia_drop_%": NaN
+  },
+  {
+   "k": 3,
+   "inertia": 11179.1801,
+   "silhouette": 0.2378,
+   "ARI_seeds": 0.9749,
+   "ARI_bootstrap": 0.9689,
+   "ARI_bootstrap_sd": 0.0258,
+   "min_cluster_size": 495,
+   "secs": 0.4388,
+   "inertia_drop_%": 15.3067
+  },
+  {
+   "k": 4,
+   "inertia": 10343.8304,
+   "silhouette": 0.1907,
+   "ARI_seeds": 0.6744,
+   "ARI_bootstrap": 0.8812,
+   "ARI_bootstrap_sd": 0.1375,
+   "min_cluster_size": 412,
+   "secs": 0.6281,
+   "inertia_drop_%": 7.4724
+  },
+  {
+   "k": 5,
+   "inertia": 9612.9135,
+   "silhouette": 0.1609,
+   "ARI_seeds": 0.6074,
+   "ARI_bootstrap": 0.8789,
+   "ARI_bootstrap_sd": 0.105,
+   "min_cluster_size": 220,
+   "secs": 0.8235,
+   "inertia_drop_%": 7.0662
+  },
+  {
+   "k": 6,
+   "inertia": 9067.4403,
+   "silhouette": 0.1554,
+   "ARI_seeds": 0.6103,
+   "ARI_bootstrap": 0.776,
+   "ARI_bootstrap_sd": 0.1271,
+   "min_cluster_size": 215,
+   "secs": 1.0071,
+   "inertia_drop_%": 5.6744
+  },
+  {
+   "k": 7,
+   "inertia": 8648.4558,
+   "silhouette": 0.1628,
+   "ARI_seeds": 0.5548,
+   "ARI_bootstrap": 0.6149,
+   "ARI_bootstrap_sd": 0.0594,
+   "min_cluster_size": 202,
+   "secs": 1.0836,
+   "inertia_drop_%": 4.6208
+  },
+  {
+   "k": 8,
+   "inertia": 8209.794,
+   "silhouette": 0.1521,
+   "ARI_seeds": 0.5408,
+   "ARI_bootstrap": 0.7652,
+   "ARI_bootstrap_sd": 0.1173,
+   "min_cluster_size": 160,
+   "secs": 1.1258,
+   "inertia_drop_%": 5.0721
+  },
+  {
+   "k": 9,
+   "inertia": 7879.6733,
+   "silhouette": 0.1503,
+   "ARI_seeds": 0.5836,
+   "ARI_bootstrap": 0.6705,
+   "ARI_bootstrap_sd": 0.1015,
+   "min_cluster_size": 157,
+   "secs": 1.249,
+   "inertia_drop_%": 4.0211
+  },
+  {
+   "k": 10,
+   "inertia": 7606.9101,
+   "silhouette": 0.158,
+   "ARI_seeds": 0.6178,
+   "ARI_bootstrap": 0.6069,
+   "ARI_bootstrap_sd": 0.097,
+   "min_cluster_size": 147,
+   "secs": 1.3709,
+   "inertia_drop_%": 3.4616
+  }
+ ],
+ "sizes": {
+  "0": 710,
+  "1": 849,
+  "2": 495
+ },
+ "personas": {
+  "1": "Budget-constrained low spenders",
+  "2": "Established deal-seeking families",
+  "0": "Affluent big spenders"
+ },
+ "profile": {
+  "0": {
+   "Income": 72829.4,
+   "Total_Spending": 1177.2,
+   "Total_Purchases": 18.6,
+   "NumWebVisitsMonth": 3.0,
+   "NumDealsPurchases": 1.3,
+   "Recency": 48.9,
+   "Age": 46.7,
+   "Total_Children": 0.4,
+   "Customer_Tenure_Days": 322.0,
+   "MntWines": 551.6,
+   "MntMeatProducts": 364.4,
+   "MntGoldProds": 69.4,
+   "NumWebPurchases": 5.3,
+   "NumCatalogPurchases": 5.1,
+   "NumStorePurchases": 8.2,
+   "Kidhome": 0.0,
+   "Teenhome": 0.3,
+   "Has_Children": 0.4,
+   "Education_Level": 2.6,
+   "size": 710.0,
+   "share %": 34.6,
+   "share with partner %": 62.8
+  },
+  "1": {
+   "Income": 33555.6,
+   "Total_Spending": 81.0,
+   "Total_Purchases": 5.5,
+   "NumWebVisitsMonth": 6.5,
+   "NumDealsPurchases": 1.8,
+   "Recency": 48.6,
+   "Age": 41.8,
+   "Total_Children": 1.2,
+   "Customer_Tenure_Days": 305.9,
+   "MntWines": 32.1,
+   "MntMeatProducts": 19.1,
+   "MntGoldProds": 13.9,
+   "NumWebPurchases": 2.0,
+   "NumCatalogPurchases": 0.4,
+   "NumStorePurchases": 3.1,
+   "Kidhome": 0.8,
+   "Teenhome": 0.4,
+   "Has_Children": 0.9,
+   "Education_Level": 2.3,
+   "size": 849.0,
+   "share %": 41.3,
+   "share with partner %": 64.4
+  },
+  "2": {
+   "Income": 53914.7,
+   "Total_Spending": 689.1,
+   "Total_Purchases": 15.9,
+   "NumWebVisitsMonth": 6.6,
+   "NumDealsPurchases": 4.7,
+   "Recency": 49.7,
+   "Age": 48.5,
+   "Total_Children": 1.3,
+   "Customer_Tenure_Days": 477.0,
+   "MntWines": 415.8,
+   "MntMeatProducts": 140.7,
+   "MntGoldProds": 58.5,
+   "NumWebPurchases": 6.1,
+   "NumCatalogPurchases": 3.0,
+   "NumStorePurchases": 6.9,
+   "Kidhome": 0.4,
+   "Teenhome": 0.9,
+   "Has_Children": 1.0,
+   "Education_Level": 2.6,
+   "size": 495.0,
+   "share %": 24.1,
+   "share with partner %": 64.8
+  },
+  "overall": {
+   "Income": 52037.6,
+   "Total_Spending": 606.4,
+   "Total_Purchases": 12.5,
+   "NumWebVisitsMonth": 5.3,
+   "NumDealsPurchases": 2.3,
+   "Recency": 49.0,
+   "Age": 45.1,
+   "Total_Children": 1.0,
+   "Customer_Tenure_Days": 352.7,
+   "MntWines": 304.1,
+   "MntMeatProducts": 167.7,
+   "MntGoldProds": 43.8,
+   "NumWebPurchases": 4.1,
+   "NumCatalogPurchases": 2.7,
+   "NumStorePurchases": 5.8,
+   "Kidhome": 0.4,
+   "Teenhome": 0.5,
+   "Has_Children": 0.7,
+   "Education_Level": 2.5,
+   "size": 2054.0,
+   "share %": 100.0,
+   "share with partner %": 64.0
+  }
+ },
+ "medians": {
+  "Income": {
+   "0": 72322.0,
+   "1": 33471.0,
+   "2": 53863.0
+  },
+  "Total_Spending": {
+   "0": 1149.0,
+   "1": 57.0,
+   "2": 573.0
+  },
+  "Total_Purchases": {
+   "0": 19.0,
+   "1": 5.0,
+   "2": 15.0
+  },
+  "NumWebVisitsMonth": {
+   "0": 3.0,
+   "1": 7.0,
+   "2": 7.0
+  },
+  "NumDealsPurchases": {
+   "0": 1.0,
+   "1": 2.0,
+   "2": 4.0
+  },
+  "Recency": {
+   "0": 50.0,
+   "1": 49.0,
+   "2": 50.0
+  },
+  "Age": {
+   "0": 47.0,
+   "1": 41.0,
+   "2": 48.0
+  },
+  "Total_Children": {
+   "0": 0.0,
+   "1": 1.0,
+   "2": 1.0
+  },
+  "Customer_Tenure_Days": {
+   "0": 302.0,
+   "1": 287.0,
+   "2": 511.0
+  }
+ },
+ "tests": {
+  "Education": {
+   "chi2": 82.91367512705249,
+   "p": 1.2645890056440052e-14,
+   "dof": 8,
+   "cramers_v": 0.1420685229767716,
+   "min_expected": 11.808666017526777
+  },
+  "Complain": {
+   "chi2": 1.644495245310574,
+   "p": 0.43944284199619965,
+   "dof": 2,
+   "cramers_v": 0.02829541652898006,
+   "min_expected": 4.578870496592016
+  }
+ },
+ "pca_var": [
+  0.369,
+  0.184
+ ],
+ "init_compare": {
+  "random_mean": 9719.574128596507,
+  "random_sd": 108.35652165719135,
+  "pp_mean": 9857.943913333002,
+  "pp_sd": 237.04708261389698
+ }
+}

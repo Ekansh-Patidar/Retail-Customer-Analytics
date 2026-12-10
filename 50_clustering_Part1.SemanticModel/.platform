@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "50_clustering_Part1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2fe7ab90-cd1a-4ef2-b446-ba9d1cd1e4b6"
+  }
+}

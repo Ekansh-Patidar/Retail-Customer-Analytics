@@ -1,0 +1,118 @@
+{
+ "reference_date": "2014-06-29",
+ "income_median": 51523.5,
+ "rows_in": 2240,
+ "rows_out": 2054,
+ "columns_out": [
+  "ID",
+  "Year_Birth",
+  "Education",
+  "Marital_Status",
+  "Income",
+  "Kidhome",
+  "Teenhome",
+  "Dt_Customer",
+  "Recency",
+  "MntWines",
+  "MntFruits",
+  "MntMeatProducts",
+  "MntFishProducts",
+  "MntSweetProducts",
+  "MntGoldProds",
+  "NumDealsPurchases",
+  "NumWebPurchases",
+  "NumCatalogPurchases",
+  "NumStorePurchases",
+  "NumWebVisitsMonth",
+  "AcceptedCmp3",
+  "AcceptedCmp4",
+  "AcceptedCmp5",
+  "AcceptedCmp1",
+  "AcceptedCmp2",
+  "Complain",
+  "Response",
+  "Income_Imputed",
+  "Education_Level",
+  "Age",
+  "Customer_Tenure_Days",
+  "Customer_Tenure_Months",
+  "Total_Spending",
+  "Total_Purchases",
+  "Total_Children",
+  "Has_Children",
+  "Living_With",
+  "Household_Size",
+  "Income_Band",
+  "Age_Band",
+  "Spend_per_Purchase",
+  "Total_Accepted_Cmp"
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "name": "Load",
+   "detail": "tab-delimited source, 2240 rows x 29 columns",
+   "affected": 2240
+  },
+  {
+   "step": 2,
+   "name": "Parse Dt_Customer",
+   "detail": "text dd-mm-yyyy -> date (locale must be set to day-first in Power Query)",
+   "affected": 2240
+  },
+  {
+   "step": 3,
+   "name": "Remove duplicate customers",
+   "detail": "rows identical on all 28 non-ID columns (same birth year, income, enrolment date, recency and every spend/purchase count) - almost surely the same customer entered twice",
+   "affected": 182
+  },
+  {
+   "step": 4,
+   "name": "Remove implausible Year_Birth",
+   "detail": "Year_Birth < 1920 (age > 94 at reference date 2014-06-29): [1893, 1899, 1900]",
+   "affected": 3
+  },
+  {
+   "step": 5,
+   "name": "Remove extreme Income",
+   "detail": "Income > 200,000 (value(s) [666666.0]; next largest = 162,397); clearly a data-entry placeholder",
+   "affected": 1
+  },
+  {
+   "step": 6,
+   "name": "Impute missing Income",
+   "detail": "replace null with the median income 51,523.5; flag column Income_Imputed added",
+   "affected": 24
+  },
+  {
+   "step": 7,
+   "name": "Standardise Marital_Status",
+   "detail": "Alone/Absurd/YOLO -> Single (Alone is a synonym; Absurd and YOLO are joke entries from people who did not declare a partner)",
+   "affected": 7
+  },
+  {
+   "step": 8,
+   "name": "Standardise Education label",
+   "detail": "'2n Cycle' -> '2nd Cycle' (typo); ordinal level Basic < 2nd Cycle < Graduation < Master < PhD",
+   "affected": 186
+  },
+  {
+   "step": 9,
+   "name": "Derive features",
+   "detail": "Age, Customer_Tenure_Days/Months, Total_Spending, Total_Purchases, Total_Children, Has_Children, Living_With, Household_Size, Income_Band, Age_Band, Spend_per_Purchase, Total_Accepted_Cmp; reference date = 2014-06-29 (latest Dt_Customer)",
+   "affected": 2054
+  },
+  {
+   "step": 10,
+   "name": "Drop constant columns",
+   "detail": "['Z_CostContact', 'Z_Revenue'] (Z_CostContact = 3 MU, Z_Revenue = 11 MU are kept as constants in Section 3)",
+   "affected": 2
+  },
+  {
+   "step": 11,
+   "name": "Export",
+   "detail": "50_marketing_cleaned.csv: 2054 rows x 42 columns",
+   "affected": 2054
+  }
+ ]
+}

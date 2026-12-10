@@ -1,0 +1,464 @@
+{
+ "k_final": {
+  "wellSeperated": 3,
+  "Compact": 5,
+  "Subclusters": 4,
+  "Skewed": 3
+ },
+ "min_samples": {
+  "wellSeperated": 4,
+  "Compact": 4,
+  "Subclusters": 4,
+  "Skewed": 5
+ },
+ "eps_auto": {
+  "wellSeperated": 0.189,
+  "Compact": 0.055,
+  "Subclusters": 0.106,
+  "Skewed": 0.23
+ },
+ "eps_final": {
+  "wellSeperated": 0.3,
+  "Compact": 0.055,
+  "Subclusters": 0.106,
+  "Skewed": 0.3
+ },
+ "best_k_sil": {
+  "wellSeperated": 3,
+  "Compact": 5,
+  "Subclusters": 4,
+  "Skewed": 3
+ },
+ "scores": [
+  {
+   "dataset": "wellSeperated",
+   "algorithm": "K-Means",
+   "n_clusters": 3,
+   "silhouette": 0.6137,
+   "davies_bouldin": 0.5374,
+   "calinski_harabasz": 773.6665,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "wellSeperated",
+   "algorithm": "Agglomerative (single)",
+   "n_clusters": 3,
+   "silhouette": 0.6137,
+   "davies_bouldin": 0.5374,
+   "calinski_harabasz": 773.6665,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "wellSeperated",
+   "algorithm": "Agglomerative (complete)",
+   "n_clusters": 3,
+   "silhouette": 0.6137,
+   "davies_bouldin": 0.5374,
+   "calinski_harabasz": 773.6665,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "wellSeperated",
+   "algorithm": "Agglomerative (average)",
+   "n_clusters": 3,
+   "silhouette": 0.6137,
+   "davies_bouldin": 0.5374,
+   "calinski_harabasz": 773.6665,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "wellSeperated",
+   "algorithm": "Agglomerative (ward)",
+   "n_clusters": 3,
+   "silhouette": 0.6137,
+   "davies_bouldin": 0.5374,
+   "calinski_harabasz": 773.6665,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "wellSeperated",
+   "algorithm": "DBSCAN",
+   "n_clusters": 3,
+   "silhouette": 0.6191,
+   "davies_bouldin": 0.5275,
+   "calinski_harabasz": 789.3563,
+   "n_noise": 7,
+   "noise_pct": 2.0896
+  },
+  {
+   "dataset": "Compact",
+   "algorithm": "K-Means",
+   "n_clusters": 5,
+   "silhouette": 0.9133,
+   "davies_bouldin": 0.1183,
+   "calinski_harabasz": 18056.9918,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Compact",
+   "algorithm": "Agglomerative (single)",
+   "n_clusters": 5,
+   "silhouette": 0.9133,
+   "davies_bouldin": 0.1183,
+   "calinski_harabasz": 18056.9918,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Compact",
+   "algorithm": "Agglomerative (complete)",
+   "n_clusters": 5,
+   "silhouette": 0.9133,
+   "davies_bouldin": 0.1183,
+   "calinski_harabasz": 18056.9918,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Compact",
+   "algorithm": "Agglomerative (average)",
+   "n_clusters": 5,
+   "silhouette": 0.9133,
+   "davies_bouldin": 0.1183,
+   "calinski_harabasz": 18056.9918,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Compact",
+   "algorithm": "Agglomerative (ward)",
+   "n_clusters": 5,
+   "silhouette": 0.9133,
+   "davies_bouldin": 0.1183,
+   "calinski_harabasz": 18056.9918,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Compact",
+   "algorithm": "DBSCAN",
+   "n_clusters": 5,
+   "silhouette": 0.9207,
+   "davies_bouldin": 0.111,
+   "calinski_harabasz": 20334.2619,
+   "n_noise": 26,
+   "noise_pct": 6.5
+  },
+  {
+   "dataset": "Subclusters",
+   "algorithm": "K-Means",
+   "n_clusters": 4,
+   "silhouette": 0.759,
+   "davies_bouldin": 0.3281,
+   "calinski_harabasz": 2682.1464,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Subclusters",
+   "algorithm": "Agglomerative (single)",
+   "n_clusters": 4,
+   "silhouette": 0.649,
+   "davies_bouldin": 0.3965,
+   "calinski_harabasz": 1107.5423,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Subclusters",
+   "algorithm": "Agglomerative (complete)",
+   "n_clusters": 4,
+   "silhouette": 0.7587,
+   "davies_bouldin": 0.3287,
+   "calinski_harabasz": 2679.9926,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Subclusters",
+   "algorithm": "Agglomerative (average)",
+   "n_clusters": 4,
+   "silhouette": 0.759,
+   "davies_bouldin": 0.3281,
+   "calinski_harabasz": 2682.1464,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Subclusters",
+   "algorithm": "Agglomerative (ward)",
+   "n_clusters": 4,
+   "silhouette": 0.759,
+   "davies_bouldin": 0.3281,
+   "calinski_harabasz": 2682.1464,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Subclusters",
+   "algorithm": "DBSCAN",
+   "n_clusters": 4,
+   "silhouette": 0.7781,
+   "davies_bouldin": 0.3038,
+   "calinski_harabasz": 2913.7913,
+   "n_noise": 33,
+   "noise_pct": 8.25
+  },
+  {
+   "dataset": "Skewed",
+   "algorithm": "K-Means",
+   "n_clusters": 3,
+   "silhouette": 0.4093,
+   "davies_bouldin": 0.8573,
+   "calinski_harabasz": 658.428,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Skewed",
+   "algorithm": "Agglomerative (single)",
+   "n_clusters": 3,
+   "silhouette": 0.2655,
+   "davies_bouldin": 0.4527,
+   "calinski_harabasz": 3.8605,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Skewed",
+   "algorithm": "Agglomerative (complete)",
+   "n_clusters": 3,
+   "silhouette": 0.3434,
+   "davies_bouldin": 1.0155,
+   "calinski_harabasz": 484.9398,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Skewed",
+   "algorithm": "Agglomerative (average)",
+   "n_clusters": 3,
+   "silhouette": 0.4813,
+   "davies_bouldin": 0.5143,
+   "calinski_harabasz": 469.7987,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Skewed",
+   "algorithm": "Agglomerative (ward)",
+   "n_clusters": 3,
+   "silhouette": 0.4865,
+   "davies_bouldin": 0.4826,
+   "calinski_harabasz": 470.0855,
+   "n_noise": 0,
+   "noise_pct": 0.0
+  },
+  {
+   "dataset": "Skewed",
+   "algorithm": "DBSCAN",
+   "n_clusters": 3,
+   "silhouette": 0.5032,
+   "davies_bouldin": 0.4715,
+   "calinski_harabasz": 499.0991,
+   "n_noise": 24,
+   "noise_pct": 2.5946
+  }
+ ],
+ "k_tables": {
+  "wellSeperated": [
+   {
+    "k": 2,
+    "inertia": 332.5835,
+    "silhouette": 0.4835
+   },
+   {
+    "k": 3,
+    "inertia": 118.3611,
+    "silhouette": 0.6137
+   },
+   {
+    "k": 4,
+    "inertia": 100.1437,
+    "silhouette": 0.509
+   },
+   {
+    "k": 5,
+    "inertia": 83.7436,
+    "silhouette": 0.4163
+   },
+   {
+    "k": 6,
+    "inertia": 70.2206,
+    "silhouette": 0.3593
+   },
+   {
+    "k": 7,
+    "inertia": 60.5034,
+    "silhouette": 0.3708
+   },
+   {
+    "k": 8,
+    "inertia": 52.8349,
+    "silhouette": 0.3739
+   },
+   {
+    "k": 9,
+    "inertia": 46.6434,
+    "silhouette": 0.3776
+   },
+   {
+    "k": 10,
+    "inertia": 42.1256,
+    "silhouette": 0.3728
+   }
+  ],
+  "Compact": [
+   {
+    "k": 2,
+    "inertia": 434.7406,
+    "silhouette": 0.505
+   },
+   {
+    "k": 3,
+    "inertia": 193.2026,
+    "silhouette": 0.6451
+   },
+   {
+    "k": 4,
+    "inertia": 78.4393,
+    "silhouette": 0.7582
+   },
+   {
+    "k": 5,
+    "inertia": 4.3512,
+    "silhouette": 0.9133
+   },
+   {
+    "k": 6,
+    "inertia": 3.9482,
+    "silhouette": 0.8043
+   },
+   {
+    "k": 7,
+    "inertia": 3.6112,
+    "silhouette": 0.6873
+   },
+   {
+    "k": 8,
+    "inertia": 3.2117,
+    "silhouette": 0.5765
+   },
+   {
+    "k": 9,
+    "inertia": 2.9762,
+    "silhouette": 0.4532
+   },
+   {
+    "k": 10,
+    "inertia": 2.7028,
+    "silhouette": 0.469
+   }
+  ],
+  "Subclusters": [
+   {
+    "k": 2,
+    "inertia": 248.1798,
+    "silhouette": 0.6377
+   },
+   {
+    "k": 3,
+    "inertia": 85.6554,
+    "silhouette": 0.7226
+   },
+   {
+    "k": 4,
+    "inertia": 37.5247,
+    "silhouette": 0.759
+   },
+   {
+    "k": 5,
+    "inertia": 25.1579,
+    "silhouette": 0.6472
+   },
+   {
+    "k": 6,
+    "inertia": 22.0418,
+    "silhouette": 0.572
+   },
+   {
+    "k": 7,
+    "inertia": 19.3232,
+    "silhouette": 0.5522
+   },
+   {
+    "k": 8,
+    "inertia": 16.8295,
+    "silhouette": 0.4754
+   },
+   {
+    "k": 9,
+    "inertia": 14.3771,
+    "silhouette": 0.4748
+   },
+   {
+    "k": 10,
+    "inertia": 12.0915,
+    "silhouette": 0.4246
+   }
+  ],
+  "Skewed": [
+   {
+    "k": 2,
+    "inertia": 1233.5363,
+    "silhouette": 0.3503
+   },
+   {
+    "k": 3,
+    "inertia": 761.8623,
+    "silhouette": 0.4093
+   },
+   {
+    "k": 4,
+    "inertia": 557.8878,
+    "silhouette": 0.3646
+   },
+   {
+    "k": 5,
+    "inertia": 409.9693,
+    "silhouette": 0.3832
+   },
+   {
+    "k": 6,
+    "inertia": 318.7248,
+    "silhouette": 0.385
+   },
+   {
+    "k": 7,
+    "inertia": 269.5716,
+    "silhouette": 0.378
+   },
+   {
+    "k": 8,
+    "inertia": 230.6436,
+    "silhouette": 0.3835
+   },
+   {
+    "k": 9,
+    "inertia": 203.2512,
+    "silhouette": 0.3816
+   },
+   {
+    "k": 10,
+    "inertia": 183.4198,
+    "silhouette": 0.3777
+   }
+  ]
+ }
+}
